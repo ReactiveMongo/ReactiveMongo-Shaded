@@ -15,7 +15,7 @@ import xsbti.FileConverter
 object Shaded {
   import XmlUtil.transformPomDependencies
 
-  val nettyVer = "4.2.21.Final"
+  val nettyVer = "4.2.22.Final"
 
   type FileRef = HashedVirtualFileRef
 
